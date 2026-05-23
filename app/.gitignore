@@ -1,0 +1,9 @@
+# Android Studio / Gradle lokal
+*.iml
+.gradle/
+local.properties
+/build/
+/.idea/workspace.xml
+/.idea/libraries/
+/.idea/caches/
+.DS_Store
